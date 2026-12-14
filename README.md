@@ -9,7 +9,7 @@ Detección y clasificación de señales de tráfico en imagen y vídeo con un mo
 ## Qué hace
 
 - Prueba un YOLOv8 preentrenado y después lo entrena con un dataset de señales de tráfico.
-- Valida el modelo con el conjunto de test y hace predicciones sobre imágenes y vídeo.
+- Valida el modelo con el conjunto de validación y hace predicciones sobre imágenes y vídeo.
 - Incluye un script aparte que detecta colores y caras en tiempo real con la webcam (OpenCV).
 
 ## Resultados
